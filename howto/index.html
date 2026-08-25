@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<!-- Metadados da página, trazendo a codificação para o idioma padrão
+     ajustes do tamanho da página, autor e outros dados, se necessário.
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="nome do autor">
+    <title>Projeto How-to</title>
+    <link rel="stylesheet" href="css/style.css">   
+</head>
+
+<!-- Corpo da página, com todas as divisões e estruturais da página -->
+
+<body>
+    <!-- Conteiner principal que abriga as demais tags semânticas, em vez
+     de usar divs -->
+    <main>
+        <h1>Estrutura do HTML</h1>
+        <!-- Representa uma seção, uma divisão do documento -->
+        <section id="secao1">
+            <h2>Tag HTML</h2>
+            <p>O elemento **HTML <html> **(ou HTML root element) representa a raiz de um HTML ou XHTML documento. Todos
+                os outros elementos devem ser descendentes desse elemento.</p>
+            <article class="secao2">
+                <img src="images/html.png" alt="Ícone estilizado na cor verde">
+                <audio controls src="">Sem áudio</audio>
+                <video controls src="">Sem vídeo</video>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/html">Veja mais</a>
+            </article>
+        </section>
+
+        <section>
+            <!-- Tag de hierarquia de títulos de h1 (maior) para h6 (menor) -->
+            <h2>Tag Head</h2>
+            <!-- Tag de parágrafo, organizando o texto exibido na página -->
+            <p>O elemento HTML
+
+                <head> providencia informações gerais (metadados) sobre o documento, incluindo seu título e links para
+                    scripts e folhas de estilos.
+            </p>
+            <!-- Tag de imagem, usando o source (origem), alt (traz um pouco de acessibilidade)
+                 utilizando os leitores de tela, title(título) para exibiro nome da imagem -->
+            <img src="images/head.png" alt="Simboliza um espaço de dados no html" title="Imagem">
+            <!-- Tag audio que recebe o source (origem) -->
+            <audio controls src=""></audio>
+            <!-- Tag video que recebe o source (origem), além de
+                 width (largura) e height (altura) em pixels(p)-->
+            <video controls src=""></video>
+            <!-- Tag a (âncora) que representa links para outras página ou arquivos,
+                 além das propriedades target (alvo)
+                 _blank (nova), _self(padrão), _parent (iframe interno) e _top (iframe) -->
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/head" target="_blank">Clique
+                aqui</a>
+        </section>
+
+        <section>
+            <h2>Tag Body</h2>
+            <p>O elemento
+
+                <body> do HTML representa o conteúdo de um documento HTML.
+                    É permitido apenas um
+
+                    <body> por documento.
+            </p>
+            <img src="images/body.png" alt="Representa o corpo da página">
+            <audio controls src=""></audio>
+            <video controls src=""></video>
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/body">Veja aqui</a>
+        </section>
+
+        <section>
+            <h2>Tag Main</h2>
+            <p>O elemento
+            <main> define o conteúdo principal dentro do
+
+                <body> em seu documento
+                    ou aplicação. Entende-se como conteúdo principal aquele relacionado diretamente
+                    com o tópico central da página ou com a funcionalidade central da aplicação. </p>
+                    <img src="images/main.png" alt="Representa um container abrigando os demais elementos">
+                    <audio controls src=""></audio>
+                    <video controls src=""></video>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/main">Saiba mais</a>
+        </section>
+
+        <section>
+            <h2>Tag Section</h2>
+            <p>O elemento HTML
+            <section> representa uma seção genérica contida em um documento HTML,
+                geralmente com um título, quando não existir um elemento semântico mais específico para representá-lo.
+                </p>
+                <img src="images/section.png" alt="Representa as divisões de uma página">
+                <audio controls src=""></audio>
+                <video controls src=""></video>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/section">Descubra mais</a>
+            </section>
+
+            <section>
+                <h2>Tag img</h2>
+                <p>O elemento **HTML <img> **(or HTML Image Element) representa a inserção de imagem no documento,
+                    sendo implementado também pelo HTML5 para uma melhor experiência com o elemento
+                <figure> e <figcaption>.</p>
+                        <img src="images/img.png" alt="Representa uma imagem no formato PNG">
+                        <audio controls src=""></audio>
+                        <video controls src=""></video>
+                        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/img">Acesse
+                            aqui</a>
+            </section>
+
+            <section>
+                <h2>Tag audio</h2>
+                <p>O elemento audio é utilizado para embutir conteúdo de som em um documento HTML ou XHTML.
+                    O elemento audio foi adicionado como parte do HTML5.</p>
+                <img src="images/audio.png" alt="Imagem representando um arquivo MP3">
+                <audio controls src="audio/TheZombies.mp3"></audio>
+                <video controls src=""></video>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/audio">Aprenda mais</a>
+            </section>
+
+            <section>
+                <h2>Tag video</h2>
+                <p>O elemento HTML video incorpora um reprodutor de mídia que suporta a reprodução de vídeo no
+                    documento.
+                    Você também pode usar video para conteúdo de áudio, mas o elemento audio pode proporcionar
+                    uma experiência de usuário mais adequada.</p>
+                <img src="images/mkv.png" alt="Representa o formato do vídeo mkv (Matrouska)">
+                <audio controls src=""></audio>
+                <video autoplay muted controls width="360">
+                    <source src="video/DoomsDay.mp4" type="video/mp4">
+                </video>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/video">Assista mais</a>
+            </section>
+
+            <section>
+                <h2>Tag a href</h2>
+                <p>O elemento <a> em HTML (ou elemento âncora), com o atributo href cria-se um hiperligação nas páginas
+                        web,
+                        arquivos, endereços de emails, ligações na mesma página ou endereços na URL. O conteúdo dentro
+                        de cada <a>
+                            precisará indicar o destino do link.</p>
+                <img src="" alt="">
+                <audio controls src=""></audio>
+                <video controls src=""></video>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/a">Veja aqui</a>
+            </section>
+
+            <section>
+                <h2>Tag ul</h2>
+                <p>O elemento HTML ul (ou elemento HTML de Lista desordenada) representa uma lista de itens sem ordem
+                    rígida, isto é,
+                    uma coleção de itens que não trazem uma ordenação numérica e as suas posições, nessa lista, são
+                    irrelevantes.</p>
+                <img src="images/ul.png" alt="">
+                <audio controls src=""></audio>
+                <video controls src=""></video>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/ul">Liste mais</a>
+            </section>
+
+            <section>
+                <h2>Tag li</h2>
+                <p>O elemento HTML li (ou a Lista dos Itens de um elemento HTML) é usado para representar um item que
+                    faz parte de uma lista. Este item deve estar contido em um elemento pai: uma lista ordenada (ol), uma lista desordenada (ul)
+                    , ou um menu (menu) e representa uma única entidade dessa lista.</p>
+                    <section>
+                        <ul>
+                            <li>Primeiro</li>
+                            <li>Segundo</li>
+                            <li>Terceiro</li>
+                        </ul>
+
+                        <ol>
+                            <li>Primeiro</li>
+                            <li>Segundo</li>
+                            <li>Terceiro</li>
+                        </ol>
+                    </section=>
+                <img src="images/li.png" alt="">
+                <audio controls src=""></audio>
+                <video controls src=""></video>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/li">Olhe mais</a>
+            </section>
+    </main>
+</body>
+
+</html>
